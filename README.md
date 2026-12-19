@@ -4,7 +4,7 @@ Aplicación web con Streamlit que visualiza el conjunto de datos de anuncios de 
 
 ## Aplicación desplegada
 
-La aplicación está desplegada en Render: https://<APP_NAME>.onrender.com/
+La aplicación está desplegada en Render: https://vehicles-dashboard-lce5.onrender.com/
 
 ## Contenido del repositorio
 
